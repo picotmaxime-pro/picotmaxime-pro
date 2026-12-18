@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./banner.png" width="100%" alt="Bannière de Maxime Picot">
+</div>
+
 # PICOT Maxime
 
 ### Étudiant en STI2D. Passionné d'informatique, de développement et de nouvelles technologies.
