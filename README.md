@@ -18,12 +18,12 @@ J'aime particulièrement explorer les systèmes informatiques, les réseaux, le 
 
 ## Mes domaines d'intérêt
 
-- 🖥️ Systèmes informatiques
-- 🌐 Réseaux et infrastructures
-- 🔧 Hardware et composants informatiques
-- 🐧 Linux et environnements virtuels
-- 💻 Développement web
-- 🚀 Innovation et nouvelles technologies
+- Systèmes informatiques
+- Réseaux et infrastructures
+- Hardware et composants informatiques
+- Linux et environnements virtuels
+- Développement web
+- Innovation et nouvelles technologies
 
 ## Mes projets
 
